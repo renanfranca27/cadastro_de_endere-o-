@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Endereço</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <div class="container mt-5">
+    <div class="card shadow-lg">
+      <div class="card-header bg-dark text-white">
+        <h4 class="mb-0">Cadastro de Endereço</h4>
+      </div>
+      <div class="card-body">
+        <form>
+          <div class="row mb-3">
+            <div class="col-md-4">
+              <label for="cep" class="form-label">CEP</label>
+              <input type="text" class="form-control" id="cep" placeholder="Digite seu CEP" maxlength="9" onblur="pesquisarcep(this.value)">
+
+            </div>
+            <div class="col-md-8">
+              <label for="rua" class="form-label">Rua</label>
+              <input type="text" class="form-control" id="rua" placeholder=" Digite sua Rua ">
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <div class="col-md-4">
+              <label for="bairro" class="form-label">Bairro</label>
+              <input type="text" class="form-control" id="bairro" placeholder="Digite seu Bairro" >
+            </div>
+            <div class="col-md-4">
+              <label for="cidade" class="form-label">Cidade</label>
+              <input type="text" class="form-control" id="cidade" placeholder="Digite a sua Cidade " >
+            </div>
+            <div class="col-md-4">
+              <label for="estado" class="form-label">Estado</label>
+              <input type="text" class="form-control" id="estado" placeholder="Digite seu Estado" >
+            </div>
+          </div>
+
+          <div class="row mb-3">
+            <div class="col-md-4">
+              <label for="numero" class="form-label">Número</label>
+              <input type="number" class="form-control" id="numero" placeholder="Digite o número">
+            </div>
+            <div class="col-md-8">
+              <label for="complemento" class="form-label">Complemento</label>
+              <input type="text" class="form-control" id="complemento" placeholder="Apartamento, Bloco, etc.">
+            </div>
+          </div>
+
+          <div class="text-end">
+            <button type="submit" class="btn btn-success"  id="Cadastrar">Cadastrar</button>
+            <button type="reset" class="btn btn-secondary"  id="Limpar">Limpar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  <script src="controlle.js"></script>
+  </body>
